@@ -84,6 +84,54 @@ Staff get every order in their app, in Telegram, on web screens, on the kitchen 
 
 ---
 
+## 💌 Taklif — online invitations that open like a real envelope
+
+<table>
+<tr>
+<td width="34%" align="center" valign="top">
+  <img src="assets/taklif_hero.jpg" alt="Taklif: the landing page on a phone" width="260">
+</td>
+<td width="66%" valign="top">
+
+**[taklif-puce.vercel.app](https://taklif-puce.vercel.app)** · private repository
+
+My own product, live in production: an online invitation constructor for Uzbekistan.
+The host picks a template, makes it their own and sends guests one link. The guest taps the wax seal,
+the envelope opens, the invitation slides out, and the guest answers whether they are coming.
+
+- 🎨 **37 templates** for weddings, nikoh, birthdays, jubilees, family days, business events and holidays,
+  the art drawn in code as SVG; 7 palettes and 7 heading fonts
+- ✉️ **Three ways to open**: an envelope sealed with wax that carries the initials from the names, doors or a scroll;
+  gold dust, petals, confetti or snow on top; the 3D envelope on the landing page runs on three.js
+- 🛠 **Constructor** with a live phone preview and autosave: greeting, countdown, programme of the day,
+  place and map, dress code and a photo gallery switch on and off and change order; up to 6 own photos;
+  ready greetings typed out for the occasion
+- 🌐 Invitations in Russian, Uzbek (Latin) and English
+- 🙋 **Guest answers**: name, yes or no, how many people, a wish; the guest can change the answer later,
+  the host sees every answer and the totals on a private management page, no account needed
+- 💳 Publishing from 200 000 soum: paid options add to a running total, capped at 400 000 soum;
+  Payme and Click checkout built and covered by tests
+- 🔐 One Next.js app with the API in route handlers and PostgreSQL; the host's edit link is a 32-byte
+  secret token kept only as a SHA-256 hash · 240 tests on Vitest
+
+`Next.js 16` `React 19` `TypeScript` `PostgreSQL` `three.js` `Zod` `Vitest` `Vercel`
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="assets/taklif_envelope_sealed.jpg" alt="Taklif: an envelope closed with a wax seal" width="100%"><br><sub>The envelope, closed with a wax seal</sub></td>
+<td width="50%" align="center" valign="top"><img src="assets/taklif_envelope_open.jpg" alt="Taklif: the invitation out of the opened envelope" width="100%"><br><sub>One tap: the invitation slides out</sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="assets/taklif_constructor.jpg" alt="Taklif constructor: blocks, effects and opening on the left, the phone preview in the middle, text and photos on the right" width="100%"><br><sub>The constructor: every change shows at once in the phone, the total price stays in sight. Names in the screenshots are the templates' samples.</sub></td>
+</tr>
+</table>
+
+---
+
 ## 🚀 More work
 
 <table>
