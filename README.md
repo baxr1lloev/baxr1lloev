@@ -15,7 +15,7 @@
   the web app, staff Telegram bot, owner cabinet, payments, server, backups and CI/CD.
 - **I write tested code.** 6,000+ backend tests on PostgreSQL, 1,700+ guest app, 900+ business app and 850+ web tests;
   every server deploy ends with a health check.
-- **I handle money and concurrency carefully.** Payme and Click payments with refunds, Rahmat (Multicard) built against its sandbox,
+- **I handle money and concurrency carefully.** Payme, Click and Rahmat (Multicard) payments with refunds, built against the providers' sandboxes;
   orders guarded by row and advisory locks.
 - **I build for real people in real languages.** Interfaces in Uzbek (Latin and Cyrillic), Russian and English.
 - Almost 2 years of commercial experience at Osiyo Tech · Computer Science student · open to remote work.
@@ -40,7 +40,7 @@ from their phone and pick up by number, or scan the QR code on the table and ord
 Staff get every order in their app, in Telegram, on web screens, on the kitchen screen and on a TV board.
 
 - 📲 **Two native apps** on Expo / React Native: both live in the App Store (Uzbekistan) and in closed testing
-  on Google Play. Guest app 1.1, now in App Review: the iOS 26 Liquid Glass tab bar, the order on the
+  on Google Play. Guest app 1.1, the next App Store release (1.0 is in the store today): the iOS 26 Liquid Glass tab bar, the order on the
   Lock Screen and in the Dynamic Island (Live Activity over APNs), table booking on the floor plan,
   orders as tickets and receipts, over-the-air updates, anonymous crash reports; 4 languages
 - 🧑‍💼 **Business app** for owners, managers, cashiers and waiters: screens by role on iPhone and iPad,
@@ -55,7 +55,7 @@ Staff get every order in their app, in Telegram, on web screens, on the kitchen 
   menu import from text, Excel or a photo of a paper menu (Claude API)
 - 📊 **Owner cabinet**: menu, printable QR signs, roles and permissions, reports with Excel
   export, an action log, feature plans per venue
-- 💳 Payme / Click payments and refunds, Rahmat (Multicard) in the sandbox · 🍳 kitchen display · 📺 TV board
+- 💳 Payme, Click and Rahmat (Multicard) payments and refunds, built and tested against the providers' sandboxes · 🍳 kitchen display · 📺 TV board
 - 🔌 **iiko POS integration** in progress: menu and stop-list sync from iiko is built and tested, waiting for a pilot venue
 - 🛡 6,000+ backend tests, 3,500+ app and web tests · CI on GitHub Actions · encrypted nightly backups to Cloudflare R2
 
