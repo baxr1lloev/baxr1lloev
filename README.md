@@ -40,7 +40,7 @@ from their phone and pick up by number, or scan the QR code on the table and ord
 Staff get every order in their app, in Telegram, on web screens, on the kitchen screen and on a TV board.
 
 - 📲 **Two native apps** on Expo / React Native: both live in the App Store (Uzbekistan) and in closed testing
-  on Google Play. Guest app 1.1, the next App Store release (1.0 is in the store today): the iOS 26 Liquid Glass tab bar, the order on the
+  on Google Play. New in guest app 1.1: the iOS 26 Liquid Glass tab bar, the order on the
   Lock Screen and in the Dynamic Island (Live Activity over APNs), table booking on the floor plan,
   orders as tickets and receipts, over-the-air updates, anonymous crash reports; 4 languages
 - 🧑‍💼 **Business app** for owners, managers, cashiers and waiters: screens by role on iPhone and iPad,
