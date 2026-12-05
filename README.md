@@ -182,5 +182,5 @@ HMAC-verified requests, a photo pipeline, moderation and before/after posts in a
 
 ## 📫 Let's talk
 
-Open to remote full-time or contract work. More of my work, in 3D: **[baxrilloev.vercel.app](https://baxrilloev.vercel.app)**.
+Open to remote full-time or contract work. More of my work, in 3D: **[baxrilloev.vercel.app](https://baxrilloev.vercel.app)** ([source](https://github.com/baxr1lloev/portfolio)).
 The fastest way to reach me is [Telegram @baxrilloev](https://t.me/baxrilloev); email works too — [bbaxrilloev@gmail.com](mailto:bbaxrilloev@gmail.com).
