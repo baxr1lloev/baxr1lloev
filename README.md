@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://baxrilloev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-baxrilloev.vercel.app-ff8a3d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://t.me/baxrilloev"><img src="https://img.shields.io/badge/Telegram-@baxrilloev-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:bbaxrilloev@gmail.com"><img src="https://img.shields.io/badge/Email-bbaxrilloev@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://green-api.com/certificates/developer/df43c968e3bc47b4.pdf"><img src="https://img.shields.io/badge/GREEN--API-certified_developer-3d9a05?style=for-the-badge" alt="GREEN-API certified developer"></a>
@@ -10,10 +11,12 @@
 
 ### ⚡ Why work with me
 
-- **I ship whole products, not just tickets.** Navbatsiz below is mine end to end: guest app, staff Telegram bot,
-  owner cabinet, payments, server, backups and CI/CD.
-- **I write tested code.** 4,000+ backend tests on PostgreSQL and 370+ web tests; every push to `main` passes CI and a health check before it goes live.
-- **I handle money and concurrency carefully.** Payme and Click payments with refunds, orders guarded by row and advisory locks.
+- **I ship whole products, not just tickets.** Navbatsiz below is mine end to end: two native apps in the App Store,
+  the web app, staff Telegram bot, owner cabinet, payments, server, backups and CI/CD.
+- **I write tested code.** 6,000+ backend tests on PostgreSQL, 1,700+ guest app, 900+ business app and 850+ web tests;
+  every server deploy ends with a health check.
+- **I handle money and concurrency carefully.** Payme and Click payments with refunds, Rahmat (Multicard) built against its sandbox,
+  orders guarded by row and advisory locks.
 - **I build for real people in real languages.** Interfaces in Uzbek (Latin and Cyrillic), Russian and English.
 - Almost 2 years of commercial experience at Osiyo Tech · Computer Science student · open to remote work.
 
@@ -28,13 +31,21 @@
 </td>
 <td width="66%" valign="top">
 
-**[navbatsiz.app](https://navbatsiz.app)** · [company site](https://business.navbatsiz.app) · private repository
+**[navbatsiz.app](https://navbatsiz.app)** · [company site](https://business.navbatsiz.app) · private repository<br>
+App Store: **[Navbatsiz](https://apps.apple.com/uz/app/navbatsiz/id6840022818)** for guests ·
+**[Navbatsiz Business](https://apps.apple.com/uz/app/navbatsiz-business/id6840022184)** for venue staff
 
 A food pre-order and table-ordering platform for cafés in Uzbekistan. Guests order and pay
 from their phone and pick up by number, or scan the QR code on the table and order from their seat.
-Staff get every order in Telegram, on their own web screens, on the kitchen screen and on a TV board.
+Staff get every order in their app, in Telegram, on web screens, on the kitchen screen and on a TV board.
 
-- 📱 **Guest app**, also a Telegram Mini App: catalog, cart, live order status, SMS sign-in,
+- 📲 **Two native apps** on Expo / React Native: both live in the App Store (Uzbekistan) and in closed testing
+  on Google Play. Guest app 1.1, now in App Review: the iOS 26 Liquid Glass tab bar, the order on the
+  Lock Screen and in the Dynamic Island (Live Activity over APNs), table booking on the floor plan,
+  orders as tickets and receipts, over-the-air updates, anonymous crash reports; 4 languages
+- 🧑‍💼 **Business app** for owners, managers, cashiers and waiters: screens by role on iPhone and iPad,
+  push for calls and orders, the hall, bills and payments, pickup QR scanner, stop-list, bookings
+- 📱 **Web app**, also a Telegram Mini App: catalog, cart, live order status, SMS sign-in,
   one-time pickup QR, an open bill at the table, 4 languages
 - 🪑 **Live hall**: the venue's own floor plan with free and taken tables and guest counts,
   refreshed every 30 s; guests book a table right on the plan and get a booking ticket
@@ -44,10 +55,11 @@ Staff get every order in Telegram, on their own web screens, on the kitchen scre
   menu import from text, Excel or a photo of a paper menu (Claude API)
 - 📊 **Owner cabinet**: menu, printable QR signs, roles and permissions, reports with Excel
   export, an action log, feature plans per venue
-- 💳 Payme / Click payments and refunds · 🍳 kitchen display · 📺 TV board
-- 🛡 4,000+ backend and 370+ web tests · CI/CD on GitHub Actions · encrypted nightly backups
+- 💳 Payme / Click payments and refunds, Rahmat (Multicard) in the sandbox · 🍳 kitchen display · 📺 TV board
+- 🔌 **iiko POS integration** in progress: menu and stop-list sync from iiko is built and tested, waiting for a pilot venue
+- 🛡 6,000+ backend tests, 3,500+ app and web tests · CI on GitHub Actions · encrypted nightly backups to Cloudflare R2
 
-`Next.js 16` `React 19` `TypeScript` `Django 5 / DRF` `PostgreSQL` `Redis` `Docker Compose` `Cloudflare Tunnel & R2` `Vercel`
+`Expo / React Native` `Next.js 16` `React 19` `TypeScript` `Django 5 / DRF` `PostgreSQL` `Redis` `Docker Compose` `Cloudflare Tunnel & R2` `Vercel`
 
 </td>
 </tr>
@@ -55,12 +67,13 @@ Staff get every order in Telegram, on their own web screens, on the kitchen scre
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><img src="assets/nb_home.png" alt="Navbatsiz home screen" width="100%"><br><sub>Catalog: places, categories, filters</sub></td>
-<td width="33%" align="center" valign="top"><img src="assets/nb_venue.png" alt="Navbatsiz venue page with the live hall" width="100%"><br><sub>Venue: ready time, booking ticket, live hall</sub></td>
-<td width="33%" align="center" valign="top"><img src="assets/nb_book.png" alt="Navbatsiz table booking on the hall plan" width="100%"><br><sub>Booking: pick a table on the plan</sub></td>
+<td width="25%" align="center" valign="top"><img src="assets/app_catalog.jpg" alt="Navbatsiz app: catalog" width="100%"><br><sub>Catalog: places, categories, filters</sub></td>
+<td width="25%" align="center" valign="top"><img src="assets/app_venue.jpg" alt="Navbatsiz app: venue page" width="100%"><br><sub>Venue: booking ticket, map, repeat order</sub></td>
+<td width="25%" align="center" valign="top"><img src="assets/app_booking.jpg" alt="Navbatsiz app: table booking on the hall plan" width="100%"><br><sub>Booking: pick a table on the plan</sub></td>
+<td width="25%" align="center" valign="top"><img src="assets/app_orders.jpg" alt="Navbatsiz app: orders as tickets and receipts" width="100%"><br><sub>Orders: the live ticket and receipts</sub></td>
 </tr>
 <tr>
-<td colspan="3" align="center"><sub>Live screens of navbatsiz.app. Burger King is our own test venue, not a customer.</sub></td>
+<td colspan="4" align="center"><sub>Screens of the guest app 1.1 on iPhone. «Navbatsiz test» is our own test venue, not a customer.</sub></td>
 </tr>
 </table>
 
@@ -146,6 +159,7 @@ HMAC-verified requests, a photo pipeline, moderation and before/after posts in a
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=f7df1e)
 ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
+![React Native](https://img.shields.io/badge/React_Native_&_Expo-20232a?style=flat-square&logo=expo&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux_Toolkit-593d88?style=flat-square&logo=redux&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss)
 ![GSAP](https://img.shields.io/badge/GSAP-0ae448?style=flat-square&logo=greensock&logoColor=white)
@@ -168,5 +182,5 @@ HMAC-verified requests, a photo pipeline, moderation and before/after posts in a
 
 ## 📫 Let's talk
 
-Open to remote full-time or contract work. The fastest way to reach me is
-[Telegram @baxrilloev](https://t.me/baxrilloev); email works too — [bbaxrilloev@gmail.com](mailto:bbaxrilloev@gmail.com).
+Open to remote full-time or contract work. More of my work, in 3D: **[baxrilloev.vercel.app](https://baxrilloev.vercel.app)**.
+The fastest way to reach me is [Telegram @baxrilloev](https://t.me/baxrilloev); email works too — [bbaxrilloev@gmail.com](mailto:bbaxrilloev@gmail.com).

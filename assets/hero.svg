@@ -51,7 +51,7 @@
 
   <g transform="translate(64 214)">
     <text class="line l1" y="0">I ship products end to end — UI, API, database, deploy.</text>
-    <text class="line l2" y="0">Next.js · React · TypeScript · Django · PostgreSQL</text>
+    <text class="line l2" y="0">Next.js · React Native · TypeScript · Django · PostgreSQL</text>
     <text class="line l3" y="0">Telegram bots &amp; Mini Apps · Payme / Click payments</text>
     <text class="line l4" y="0">Tests first · CI/CD · products that are live, not just repos</text>
   </g>
