@@ -13,8 +13,8 @@
 
 - **I ship whole products, not just tickets.** Navbatsiz below is mine end to end: two native apps in the App Store,
   the web app, staff Telegram bot, owner cabinet, payments, server, backups and CI/CD.
-- **I write tested code.** 6,000+ backend tests on PostgreSQL, 1,700+ guest app, 900+ business app and 850+ web tests;
-  every server deploy ends with a health check.
+- **I write tested code.** Navbatsiz alone has 6,600+ backend tests on PostgreSQL, 1,800+ for the guest app,
+  900+ for the business app and 1,100+ for the web; every server deploy ends with a health check.
 - **I handle money and concurrency carefully.** Payme, Click and Rahmat (Multicard) payments with refunds, built against the providers' sandboxes;
   orders guarded by row and advisory locks.
 - **I build for real people in real languages.** Interfaces in Uzbek (Latin and Cyrillic), Russian and English.
@@ -40,9 +40,9 @@ from their phone and pick up by number, or scan the QR code on the table and ord
 Staff get every order in their app, in Telegram, on web screens, on the kitchen screen and on a TV board.
 
 - 📲 **Two native apps** on Expo / React Native: both live in the App Store (Uzbekistan) and in closed testing
-  on Google Play. New in guest app 1.1: the iOS 26 Liquid Glass tab bar, the order on the
-  Lock Screen and in the Dynamic Island (Live Activity over APNs), table booking on the floor plan,
-  orders as tickets and receipts, over-the-air updates, anonymous crash reports; 4 languages
+  on Google Play. Guest app 1.3 brings light and dark themes and one round button that calls the waiter or asks
+  for the bill; the order lives on the Lock Screen and in the Dynamic Island (Live Activity over APNs),
+  tables are booked on the floor plan, updates arrive over the air; 4 languages
 - 🧑‍💼 **Business app** for owners, managers, cashiers and waiters: screens by role on iPhone and iPad,
   push for calls and orders, the hall, bills and payments, pickup QR scanner, stop-list, bookings
 - 📱 **Web app**, also a Telegram Mini App: catalog, cart, live order status, SMS sign-in,
@@ -57,7 +57,7 @@ Staff get every order in their app, in Telegram, on web screens, on the kitchen 
   export, an action log, feature plans per venue
 - 💳 Payme, Click and Rahmat (Multicard) payments and refunds, built and tested against the providers' sandboxes · 🍳 kitchen display · 📺 TV board
 - 🔌 **iiko POS integration** in progress: menu and stop-list sync from iiko is built and tested, waiting for a pilot venue
-- 🛡 6,000+ backend tests, 3,500+ app and web tests · CI on GitHub Actions · encrypted nightly backups to Cloudflare R2
+- 🛡 6,600+ backend tests, 4,000+ app and web tests · CI on GitHub Actions · encrypted nightly backups to Cloudflare R2
 
 `Expo / React Native` `Next.js 16` `React 19` `TypeScript` `Django 5 / DRF` `PostgreSQL` `Redis` `Docker Compose` `Cloudflare Tunnel & R2` `Vercel`
 
@@ -67,13 +67,13 @@ Staff get every order in their app, in Telegram, on web screens, on the kitchen 
 
 <table>
 <tr>
-<td width="25%" align="center" valign="top"><img src="assets/app_catalog.jpg" alt="Navbatsiz app: catalog" width="100%"><br><sub>Catalog: places, categories, filters</sub></td>
-<td width="25%" align="center" valign="top"><img src="assets/app_venue.jpg" alt="Navbatsiz app: venue page" width="100%"><br><sub>Venue: booking ticket, map, repeat order</sub></td>
-<td width="25%" align="center" valign="top"><img src="assets/app_booking.jpg" alt="Navbatsiz app: table booking on the hall plan" width="100%"><br><sub>Booking: pick a table on the plan</sub></td>
+<td width="25%" align="center" valign="top"><img src="assets/app_menu.jpg" alt="Navbatsiz app: the menu with dish photos and prices" width="100%"><br><sub>Menu: photos, prices, categories</sub></td>
+<td width="25%" align="center" valign="top"><img src="assets/app_pay.jpg" alt="Navbatsiz app: choosing how to pay" width="100%"><br><sub>Payment: a wallet of cards and bank apps</sub></td>
 <td width="25%" align="center" valign="top"><img src="assets/app_orders.jpg" alt="Navbatsiz app: orders as tickets and receipts" width="100%"><br><sub>Orders: the live ticket and receipts</sub></td>
+<td width="25%" align="center" valign="top"><img src="assets/app_booking.jpg" alt="Navbatsiz app: a confirmed table booking as a ticket" width="100%"><br><sub>Booking: the table as a ticket</sub></td>
 </tr>
 <tr>
-<td colspan="4" align="center"><sub>Screens of the guest app 1.1 on iPhone. «Navbatsiz test» is our own test venue, not a customer.</sub></td>
+<td colspan="4" align="center"><sub>Screens of the guest app 1.3 on iPhone, dark theme. The venue in them is our own test venue, not a customer.</sub></td>
 </tr>
 </table>
 
@@ -84,37 +84,32 @@ Staff get every order in their app, in Telegram, on web screens, on the kitchen 
 
 ---
 
-## 💌 Taklif — online invitations that open like a real envelope
+## 💌 eTaklif — wedding invitations built on a phone
 
 <table>
 <tr>
 <td width="34%" align="center" valign="top">
-  <img src="assets/taklif_hero.jpg" alt="Taklif: the landing page on a phone" width="260">
+  <a href="https://etaklif.online"><img src="assets/etaklif_hero.jpg" alt="eTaklif: the landing page on a phone" width="260"></a>
 </td>
 <td width="66%" valign="top">
 
-**[taklif-puce.vercel.app](https://taklif-puce.vercel.app)** · private repository
+**[etaklif.online](https://etaklif.online)** · opening soon · private repository
 
-My own product, live in production: an online invitation constructor for Uzbekistan.
-The host picks a template, makes it their own and sends guests one link. The guest taps the wax seal,
-the envelope opens, the invitation slides out, and the guest answers whether they are coming.
+An online invitation service for weddings and celebrations in Uzbekistan, mine end to end. The host picks
+a template, fills in names, dates and places on a phone, pays at the end and gets one link for all the guests.
+A guest taps "Open", the music starts and the invitation unfolds. The site and all the templates are live,
+orders open soon.
 
-- 🎨 **37 templates** for weddings, nikoh, birthdays, jubilees, family days, business events and holidays,
-  the art drawn in code as SVG; 7 palettes and 7 heading fonts
-- ✉️ **Three ways to open**: an envelope sealed with wax that carries the initials from the names, doors or a scroll;
-  gold dust, petals, confetti or snow on top; the 3D envelope on the landing page runs on three.js
-- 🛠 **Constructor** with a live phone preview and autosave: greeting, countdown, programme of the day,
-  place and map, dress code and a photo gallery switch on and off and change order; up to 6 own photos;
-  ready greetings typed out for the occasion
-- 🌐 Invitations in Russian, Uzbek (Latin) and English
-- 🙋 **Guest answers**: name, yes or no, how many people, a wish; the guest can change the answer later,
-  the host sees every answer and the totals on a private management page, no account needed
-- 💳 Publishing from 200 000 soum: paid options add to a running total, capped at 400 000 soum;
-  Payme and Click checkout built and covered by tests
-- 🔐 One Next.js app with the API in route handlers and PostgreSQL; the host's edit link is a 32-byte
-  secret token kept only as a SHA-256 hash · 240 tests on Vitest
+- 🎨 **22 templates**, from Samarkand majolica and suzani embroidery to New Year parties, each with its own opening
+- 🛠 **Phone-first constructor** with a live preview: colours, fonts, parts of the celebration, music and photos
+- 🌐 Invitations in 4 languages: Uzbek, Uzbek in the new Latin alphabet, Russian and English
+- 🙋 **Named invitations** for up to 500 guests: the host sees who opened theirs and who is coming
+- 📨 A private page with the answers, Telegram notifications, a printable invitation with a QR code,
+  a post and a story for Instagram
+- 💳 Rahmat (Multicard) payments, built and tested against the sandbox
+- 🛡 1,900+ automated tests, hourly database backups
 
-`Next.js 16` `React 19` `TypeScript` `PostgreSQL` `three.js` `Zod` `Vitest` `Vercel`
+`React` `TypeScript` `Vite` `Fastify` `SQLite` `Zod` `Telegram Bot API` `Cloudflare Tunnel`
 
 </td>
 </tr>
@@ -122,13 +117,45 @@ the envelope opens, the invitation slides out, and the guest answers whether the
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><img src="assets/taklif_envelope_sealed.jpg" alt="Taklif: an envelope closed with a wax seal" width="100%"><br><sub>The envelope, closed with a wax seal</sub></td>
-<td width="50%" align="center" valign="top"><img src="assets/taklif_envelope_open.jpg" alt="Taklif: the invitation out of the opened envelope" width="100%"><br><sub>One tap: the invitation slides out</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://etaklif.online/templates/registon"><img src="assets/etaklif_registon.jpg" alt="eTaklif template Registon: blue majolica" width="100%"></a><br><sub>Registon: Samarkand majolica</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://etaklif.online/templates/zardozi"><img src="assets/etaklif_zardozi.jpg" alt="eTaklif template Zardozi: gold embroidery on green velvet" width="100%"></a><br><sub>Zardozi: gold embroidery on velvet</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://etaklif.online/templates/bahor"><img src="assets/etaklif_bahor.jpg" alt="eTaklif template Bahor: spring watercolour" width="100%"></a><br><sub>Bahor: spring watercolour</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="assets/taklif_constructor.jpg" alt="Taklif constructor: blocks, effects and opening on the left, the phone preview in the middle, text and photos on the right" width="100%"><br><sub>The constructor: every change shows at once in the phone, the total price stays in sight. Names in the screenshots are the templates' samples.</sub></td>
+<td colspan="3" align="center"><sub>Tap a picture to open the template. Names are the templates' samples.</sub></td>
 </tr>
 </table>
+
+---
+
+## 🛬 Visit Samarkand — from the aircraft door to the hotel door
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="assets/visit_earth.jpg" alt="Visit Samarkand: a 3D Earth above the booking form" width="100%"></td>
+<td width="50%" align="center" valign="top"><img src="assets/visit_terminal.jpg" alt="Visit Samarkand: the airport terminal from the air" width="100%"></td>
+</tr>
+</table>
+
+Client project, test version · private repository
+
+A platform for booking extra services at Samarkand airport: Fast Track, lounges, transfers, guides and car rental.
+The traveller sends a request, a person confirms that everything is available, and only then the traveller pays
+online and gets a voucher with a QR code.
+
+- 🌍 A photoreal 3D Earth that comes down to the terminal as you scroll; without WebGL or with reduced motion
+  there is a photograph instead
+- 🧾 Services gathered in one pass: the server applies package prices and removes duplicates, the exchange rate is fixed on the order
+- 💳 Payment integrations for Uzbek and foreign cards, vouchers with QR codes, eSIM codes, e-mail notifications
+- 🗂 Admin panel with manager and operator roles · Russian, English and Uzbek · 1,200+ backend and 440+ web tests
+
+`Next.js 16` `React 19` `TypeScript` `three.js` `Django 5 / DRF` `PostgreSQL` `Docker Compose`
+
+<sub>Not the airport's own website. Terminal photo:
+<a href="https://commons.wikimedia.org/wiki/File%3ASamarkand_Internation_Airport%27s_new_passenger_terminal.jpg">Air Marakanda</a>,
+<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped. Earth textures:
+<a href="https://commons.wikimedia.org/wiki/File%3ASolarsystemscope_texture_8k_earth_daymap.jpg">Solar System Scope</a>,
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</sub>
 
 ---
 
@@ -157,6 +184,25 @@ lifts out of the bay and comes apart.
 </table>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/baxr1lloev/city-postcards"><img src="assets/city.gif" alt="Agents City: the office tower through one day, from sunrise on" width="100%"></a>
+
+**🏙 Agents City** — a city district built in code: streets, a park, a café, a ring bus and eight residents
+who wake up, eat, walk, meet and go home on their own. In progress.<br>
+`Godot 4` `GDScript` `WebAssembly`<br>
+[Frames by the hour](https://github.com/baxr1lloev/city-postcards)
+</td>
+<td width="50%" valign="top">
+  <a href="https://taklif-puce.vercel.app"><img src="assets/taklif_envelope_sealed.jpg" alt="Taklif: an envelope closed with a wax seal" width="48%"></a>
+  <a href="https://taklif-puce.vercel.app"><img src="assets/taklif_envelope_open.jpg" alt="Taklif: the invitation out of the opened envelope" width="48%"></a>
+
+**✉️ Taklif** — an invitation constructor where the guest taps a wax seal and the card slides out of the envelope:
+37 templates drawn in code as SVG, guest answers, 230+ tests.<br>
+`Next.js 16` `React 19` `PostgreSQL` `three.js`<br>
+[Live](https://taklif-puce.vercel.app)
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
   <a href="https://plane-ruby-five.vercel.app"><img src="assets/plane.gif" alt="Outland Travel" width="100%"></a>
@@ -212,9 +258,12 @@ HMAC-verified requests, a photo pipeline, moderation and before/after posts in a
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss)
 ![GSAP](https://img.shields.io/badge/GSAP-0ae448?style=flat-square&logo=greensock&logoColor=white)
 ![three.js](https://img.shields.io/badge/three.js-000?style=flat-square&logo=threedotjs&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478cbf?style=flat-square&logo=godotengine&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000?style=flat-square&logo=fastify&logoColor=white)
 ![Django](https://img.shields.io/badge/Django_REST-092e20?style=flat-square&logo=django)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2d3748?style=flat-square&logo=prisma)
 ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
@@ -230,5 +279,5 @@ HMAC-verified requests, a photo pipeline, moderation and before/after posts in a
 
 ## 📫 Let's talk
 
-Open to remote full-time or contract work. More of my work, in 3D: **[baxrilloev.vercel.app](https://baxrilloev.vercel.app)** ([source](https://github.com/baxr1lloev/portfolio)).
+Open to remote full-time or contract work. All twelve projects in one 3D room: **[baxrilloev.vercel.app](https://baxrilloev.vercel.app)** ([source](https://github.com/baxr1lloev/portfolio)).
 The fastest way to reach me is [Telegram @baxrilloev](https://t.me/baxrilloev); email works too — [bbaxrilloev@gmail.com](mailto:bbaxrilloev@gmail.com).
